@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jeet Kumar | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      margin: 20px;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: auto;
+      background: white;
+      border: 3px solid #123c69;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      overflow: hidden;
+    }
+
+    header {
+      background-color: #123c69;
+      color: white;
+      padding: 15px 25px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .sub-title {
+      background: white;
+      color: #123c69;
+      padding: 5px 25px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    nav {
+      background-color: #123c69;
+      display: flex;
+      justify-content: flex-end;
+      padding: 10px 25px;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #66b2ff;
+      text-decoration: underline;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      margin: 25px;
+      padding: 30px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid #2b6cb0;
+      background: #dbeafe;
+      flex-shrink: 0;
+    }
+
+    h2, h3 {
+      color: #123c69;
+      margin-top: 0;
+    }
+
+    .skills {
+      display: flex;
+      gap: 10px;
+    }
+
+    .badge {
+      color: white;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>JEET KUMAR | <span style="font-weight: normal;">Portfolio</span></h1>
+    </header>
+
+    <div class="sub-title">
+      Web Developer &bull; Student &bull; Technology Enthusiast
+    </div>
+
+    <nav>
+      <a href="#">HOME</a>
+      <a href="#">ABOUT</a>
+      <a href="#">SKILLS</a>
+      <a href="#">PROJECTS</a>
+      <a href="#">CONTACT</a>
+    </nav>
+
+    <div class="card">
+      <svg class="avatar" viewBox="0 0 100 100">
+        <circle cx="50" cy="38" r="18" fill="#d99b66" />
+        <path d="M18 95 C18 68, 82 68, 82 95 Z" fill="#123c69" />
+      </svg>
+
+      <div>
+        <h2>About Me</h2>
+        <p>Passionate web developer focused on building accessible and responsive digital experiences.</p>
+
+        <h3>Technical Skills</h3>
+        <div class="skills">
+          <span class="badge" style="background:#e44d26;">HTML5</span>
+          <span class="badge" style="background:#264de4;">CSS3</span>
+          <span class="badge" style="background:#d4a017;">JavaScript</span>
+          <span class="badge" style="background:#17a2b8;">React</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
